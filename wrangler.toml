@@ -1,0 +1,12 @@
+name = "cms-oauth-pages"
+compatibility_date = "2026-03-25"
+
+# Para Cloudflare Pages Functions, não usamos 'main'
+# As funções em 'functions/' são auto-detectadas no deploy
+
+[pages]
+build_output_dir = "dist"
+
+# Variáveis de ambiente (serão sobrescritas no dashboard ou via --var)
+# GITHUB_CLIENT_ID =
+# GITHUB_CLIENT_SECRET =
